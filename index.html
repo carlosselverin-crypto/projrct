@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Bank</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+    }
+    .app {
+      max-width: 400px;
+      margin: auto;
+      padding: 20px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .card {
+      background: #111;
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.05);
+    }
+    .balance {
+      font-size: 26px;
+      margin-top: 10px;
+    }
+    .label {
+      font-size: 14px;
+      color: #aaa;
+    }
+    .transactions {
+      margin-top: 10px;
+    }
+    .transaction {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #222;
+    }
+    .transaction:last-child {
+      border-bottom: none;
+    }
+    .negative {
+      color: #ff4d4d;
+    }
+    .positive {
+      color: #4dff88;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div class="logo">Aurora</div>
+      <div>⚙️</div>
+    </div>
+
+    <div class="card">
+      <div class="label">Saldo disponível</div>
+      <div class="balance">R$ 1.200,00</div>
+    </div>
+
+    <div class="card">
+      <div class="label">Faturas / Transações</div>
+      <div class="transactions">
+        <div class="transaction">
+          <span>Netflix</span>
+          <span class="negative">-R$ 39,90</span>
+        </div>
+        <div class="transaction">
+          <span>Mercado</span>
+          <span class="negative">-R$ 120,00</span>
+        </div>
+        <div class="transaction">
+          <span>Salário</span>
+          <span class="positive">+R$ 2.000,00</span>
+        </div>
+        <div class="transaction">
+          <span>iFood</span>
+          <span class="negative">-R$ 55,20</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
